@@ -84,12 +84,3 @@ Gmail Trigger
 
 ---
 
-## 🚀 Built With
-
-This workflow was built as part of **[Nyrox](https://github.com/yourusername)** — an AI automation consultancy helping small and medium businesses run smarter with AI agents and workflow automation.
-
----
-
-## 📄 License
-
-MIT
